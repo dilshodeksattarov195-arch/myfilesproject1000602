@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "orderdarse",
+        "uuid": 4249518,
+        "checksum": "1za2o"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "production"
+    }
+}
